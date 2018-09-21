@@ -1,1 +1,0 @@
-# [Get free Air jordans giveaway](http://bit.ly/LatestAirJordanGiveaway)
